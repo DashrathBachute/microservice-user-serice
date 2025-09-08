@@ -11,4 +11,5 @@ public interface HotelService {
 
 	@GetMapping("/hotels/{hotels}")
 	Hotel getHotel(@PathVariable("hotels") String hotels);
+	
 }
